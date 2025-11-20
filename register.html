@@ -1,81 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/custom.css" />
-    <link rel="stylesheet" href="css/fonts.css" />
-    <link rel="stylesheet" href="css/general.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/burger.css" />
-    <link rel="stylesheet" href="css/cards.css" />
-    <link rel="stylesheet" href="css/form.css" />
-    <link rel="icon" type="image/png" href="img/fav.png" />
-    <title>Emergency Site</title>
-  </head>
-  <body id="register">
-    <header>
-      <nav>
-        <div id="logotype-wrapper" class="logo">
-          <a href="index.html"> LOGO-TYPE </a>
-        </div>
-        <ul class="menu">
-          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
-          <li><a class="menuItem" href="register.html">Indberet</a></li>
-        </ul>
-        <button class="burger">
-          <span class="line"></span>
-          <span class="line"></span>
-          <span class="line"></span>
-        </button>
-      </nav>
-    </header>
 
-    <main>
-      <h1>INDBERET</h1>
-      <section id="form-section">
-        <article id="form-info">
-          <h2>Overskrift</h2>
-          <p>Tekst</p>
-        </article>
-        <form id="webform"></form>
-      </section>
-      <section id="form-summary">
-        <h2>Summary</h2>
-        <article>
-          <p class="placeholder">Opsummering</p>
-        </article>
-      </section>
-    </main>
-    <footer>
-      <nav class="some">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="another">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-      <nav class="yetanother">
-        <ul>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-          <li><a href="">link</a></li>
-        </ul>
-      </nav>
-    </footer>
-    <script src="js/burger.js"></script>
-    <!-- <script src="js/main.js"></script> -->
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+
+      <a href="index.html"> <img src="/img/logohowtopetcat.png" alt="ICON"> </a>
+      <button id="toggle" class="darkmode-toggle"></button>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">How to pet a cat </a></li>
+        <li><a class="menuItem" href="register.html">Ae hotline</a></li>
+
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <h1>AE hotline</h1>
+
+    <article id="form-info">
+      <h2>Kontakt formular</h2>
+      <p>Har du prøvet alle ae metoder, men elsker din kat dig stadigvæk ikke?</p>
+      <p>Udfyld dine kontaktoplysninger og book en session og beskriv lidt om din kats adfærd, så finder vi en løsning,
+        der kan få din kat til at elske dig.</p>
+      <h3>Book en tid i kalderen her</h3>
+      <form id="webform">
+        <div class="form-group">
+          <input id="date" name="date" type="date" required>
+        </div>
+        <h3>Skriv dine kontaktoplysninger her</h3>
+
+        <div class="form-group">
+          <label for="first_name">Fornavn</label>
+          <input id="first_name" name="first_name" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="last_name">Efternavn</label>
+          <input id="last_name" name="last_name" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="telefon">Telefonnummer</label>
+          <input id="telefon" name="Telefonnummer" type="tel" required />
+        </div>
+        <h4>Kattens adfærd</h4>
+        <label><input type="checkbox" name="adfærd" value="Den bider og kradser"> Den bider og kradser</label><br>
+        <label><input type="checkbox" name="adfærd" value="Den giver dødsblikket"> Den giver dødsblikket</label><br>
+        <label><input type="checkbox" name="adfærd" value="Den bider i alle dine ledninger"> Den bider i alle dine
+          ledninger</label><br>
+        <label><input type="checkbox" name="adfærd" value="Den vælter din ynglingsvase"> Den vælter din
+          ynglingsvase</label><br>
+        <label><input type="checkbox" name="adfærd" value="Den anerkender ikke din eksistens"> Den anerkender ikke
+          din
+          eksistens</label><br>
+        <label><input type="checkbox" name="adfærd" value="Den angriber dig bagfra, som en ninja"> Den angriber dig
+          bagfra,
+          som en ninja</label><br>
+        <h4>Yderligere kommentarer</h4>
+        <textarea id="textarea" name="kommentar" rows="4" cols="40"></textarea>
+
+        <div class="form-group">
+          <label>
+            <input type="checkbox" id="accept_terms" name="accept_terms" value="yes" required />
+            Accept terms
+            <p class="error-message" id="terms-error">Please tick the box</p>
+          </label>
+        </div>
+
+        <button id="submit_btn" type="submit">Send</button>
+      </form>
+    </article>
+    <section id="form-summary">
+      <h2>Opsummering</h2><br>
+
+      <div>
+
+        <p>Date: <span id="date_output"></span></p><br>
+        <p>First name: <span id="first_name_output"></span></p><br>
+        <p>Last name: <span id="last_name_output"></span></p><br>
+        <p>Email: <span id="email_output"></span></p><br>
+        <p>Telefon: <span id="telefon_output"></span></p><br>
+        <p>Adfærd: <span id="adfaerd_output"></span></p><br>
+        <p>Kommentar: <span id="kommentar_output"></span></p><br>
+        <p>Terms accepted: <span id="terms_output"></span></p><br>
+      </div>
+      <div>Tak for dine svar, du kan snart se frem til at din kat elsker dig igen.</div>
+    </section>
+
+  </main>
+
+
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+
 </html>

@@ -1,12 +1,23 @@
 :root {
-  /* Colours */
-  --color-bg: #fceb94; /* page background /*
+  /* lightmode */
+  color-scheme: light;
+  --color-bg: #f8cf00;
+  --color-text: #000;
+  --toggle-bg: #ff4b00;
+  --form-summary-bg: #fff;
+  --main-disclamer-bg: #ff4b00;
+  --info-text-h2-bg: #ff4b00;
+  --button-notdarkmode-toggle-bg: #ff4b00;
+  --popover-bg: #fff;
+  --summary-bg: #ff4b00;
+  --input-invalid-bg: #ff0000;
+  /* page background /*
 
   /* Header */
-  --color-head-bg: #ff4b00;
+  --color-head-bg: #6f90eb;
 
   /* Logotype */
-  --color-logotype-bg: #000000;
+  --color-logotype-bg: #f9f0de;
   --color-text-logotype: #fffae2;
   --font-logotype-size: 2rem;
 
@@ -19,19 +30,20 @@
   --border-radius-links: 37px;
 
   /* Headlines og rubrik */
-  --font-h1-size: 1rem;
+  --font-h1-size: 2rem;
   --font-sub1-size: 1rem;
   --font-h2-size: 1rem;
   --font-h3-size: 1rem;
-  --color-headline-bg: #000;
+  --color-headline-bg: #000000;
   --color-headline-text-page: #fff;
 
   /* Tekst */
   --color-text: #000;
-  --color-text-inverted: #cdccc4;
+  --color-text-inverted: #fff;
+  --color-instruction-p: #fff;
 
   /*  Marginer */
-  --margin-head-bottom: 5px;
+  --margin-head-bottom: 100px;
 
   /* Borders */
   --border-radius: 37px;
@@ -46,7 +58,7 @@
   --color-cta-newscard-bg-inverted: #6f90eb;
 
   /* Fonts */
-  --font-family-sans: "Rubik", ui-sans-serif;
+  --font-family-sans: "roboto-sans", ui-sans-serif;
   --font-weight-light: 300;
   --font-weight-regular: 400;
   --font-weight-medium: 500;
@@ -54,7 +66,7 @@
 
   /* Text sizes */
   --logotype-size: 1rem;
-  --headline1-size: 2rem;
+  --headline1-size: 1rem;
   --headline2-size: 1rem;
   --headline3-size: 1rem;
   --bodytext-size: 1rem;
@@ -63,7 +75,109 @@
   --form-submit-size: 1rem;
 
   /* Infographics */
-  --color-info-bg: #676161;
-  --color-infobox-1-bg: #cfcec6;
-  --color-infobox-2-bg: #969995;
+  --color-info-bg: #f8cf00b2;
+  --color-infobox-1-bg: var(--color-instruction-p);
+  --color-infobox-2-bg: var(--color-instruction-p);
+
+  .fadeIN {
+    opacity: 0;
+    animation: fadeIn 1s ease-in forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  input:hover {
+    background-color: #6f90eb;
+  }
+
+  input:focus {
+    background-color: white;
+    border-color: black;
+  }
+
+  input:invalid {
+    border-color: red;
+    background-color: rgb(255, 224, 224);
+  }
+
+  input:user-invalid {
+    background-color: rgb(180, 163, 163);
+    border-color: red;
+  }
+
+  input:user-invalid + span::before {
+    content: "indtast en gyldig emailadresse";
+    color: red;
+    font-weight: 900;
+    font-size: 0.7rem;
+  }
+}
+
+input {
+  border: 1px solid #ccc;
+  padding: 0.25rlh;
+  border-radius: 6px;
+  box-shadow: 0px 1px 2px #0001;
+}
+
+button:not(.darkmode-toggle) {
+  border: 1px solid #000;
+  background-color: var(--button-notdarkmode-toggle-bg);
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.25rlh 0.5rlh;
+  cursor: pointer;
+}
+
+dialog {
+  width: 70%;
+  max-width: 1000px;
+  min-height: 400px;
+  justify-content: center;
+}
+
+html.dark {
+  color-scheme: dark;
+  --color-bg: #68696c;
+  --color-text: #eee;
+  --color-text-inverted: #eee;
+  --color-header-bg: #000;
+  --color-link-bg: #000;
+  --color-card-bg: #4a4545;
+  --color-cta-card-bg: #000;
+  --color-instruction-p: #4a4545;
+  --color-menu-bg: #8597ca;
+  --color-news-bg: #333;
+  --color-news-bg-inverted: #555;
+  --color-info-bg: #8597ca;
+  --color-head-bg: #8597ca;
+  --toggle-bg: #444;
+  --form-summary-bg: #333;
+  --main-disclamer-bg: #4a4545;
+  --info-text-h2-bg: #000;
+  --button-notdarkmode-toggle-bg: #000;
+  --popover-bg: #68696c;
+  --summary-bg: #8597ca;
+}
+
+button.darkmode-toggle {
+  all: unset;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10rem;
+  background: var(--toggle-bg);
+  transition: background 0.3s ease;
 }

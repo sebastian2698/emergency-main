@@ -24,3 +24,9 @@
   font-weight: var(--font-weight-medium);
   font-style: normal;
 }
+
+@font-face {
+  font-family: "roboto-sans";
+  src: url("../fonts/roboto-variablefont_wdthwght-webfont.woff2") format("woff2");
+  font-style: normal;
+}

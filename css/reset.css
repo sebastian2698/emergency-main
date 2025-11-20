@@ -31,6 +31,11 @@ svg {
   display: block;
   width: 100%;
   height: auto;
+  border: 2px solid black;
+  background-color: white;
+  max-width: 1200px;
+  justify-content: center;
+  align-items: center;
 }
 
 label {
@@ -43,7 +48,6 @@ textarea,
 select {
   font: inherit;
   color: inherit;
-  background-color: transparent;
   font-size: max(1em, 16px);
   padding: 0;
   margin: 0;

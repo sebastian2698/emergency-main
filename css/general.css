@@ -9,14 +9,14 @@ header {
 }
 
 #main-disclamer {
-  height: 225px;
-  background-color: var(--color-head-bg);
+  height: 150px;
+  background-color: var(--main-disclamer-bg);
   display: flex;
   justify-content: flex-start;
   align-items: center;
   padding-left: 2rem;
-  padding-bottom: 2%;
   margin-bottom: var(--margin-head-bottom);
+  border: 2px solid black;
 }
 
 #main-disclamer-content {
@@ -43,20 +43,24 @@ h1 {
   margin: 40px 0 20px 0;
   padding: 15px 30px;
   background-color: var(--color-head-bg);
-  font-size: var(--font-h2-size);
+  font-size: 36px;
 }
 
 #instruction p {
   grid-column: 1/-1;
   margin-bottom: 20px;
-  font-size: var(--font-h2-size);
+  font-family: "roboto-sans";
   line-height: 1.5rem;
+  background-color: var(--color-instruction-p);
+  border: 2px solid black;
+  padding: 5px;
 }
 
 .sub {
   font-size: var(--font-sub1-size);
   font-weight: var(--font-weight-light);
   color: var(--color-text-inverted);
+  font-family: "roboto-sans";
 }
 
 h2 {
@@ -67,12 +71,13 @@ h3 {
   font-size: var(--headline3-size);
 }
 
-main>h1 {
+main > h1 {
   width: calc(80% - 6rem);
 }
 
 /* NAVIGATION STRUCTURES */
-header>nav {
+header > nav {
+  display: flex;
   height: 100%;
   background-color: var(--color-menu-bg);
 }
@@ -96,15 +101,14 @@ nav a {
   display: flex;
   justify-content: flex-start;
   align-items: center;
-  height: 3.6rem;
+
+  margin: 0;
 }
 
-#logotype-wrapper>a {
+#logotype-wrapper > a {
   color: var(--color-text-logotype);
   font-size: var(--font-logotype-size);
   font-weight: var(--font-weight-medium);
-  width: max-content;
-  margin-left: 1rem;
 }
 
 /* Global menu */
@@ -118,7 +122,7 @@ header nav li a {
 }
 
 /* Pilen efter menu-tekst */
-header>nav li>a:after {
+header > nav li > a:after {
   content: " \2192";
 }
 
@@ -134,4 +138,5 @@ nav a:active {
 /* FOOTER */
 footer a {
   font-size: 0.7rem;
+  background-color: #ff4b00;
 }

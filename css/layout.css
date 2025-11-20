@@ -23,6 +23,7 @@ main {
 footer {
   display: grid;
   gap: 10px;
+  background-color: #ff4b00;
 }
 header nav,
 footer nav {
